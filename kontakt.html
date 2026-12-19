@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt – Čajovna U Slunce</title>
+<meta name="description" content="Kontakt a otevírací doba Čajovny U Slunce: Nádražní 187, Rožnov pod Radhoštěm, telefon 608 717 488.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="20" cy="20" r="7.5"/><path d="M20 4v5M20 31v5M4 20h5M31 20h5M8.7 8.7l3.5 3.5M27.8 27.8l3.5 3.5M8.7 31.3l3.5-3.5M27.8 12.2l3.5-3.5"/></g></svg>Čajovna U Slunce</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Hlavní menu"><a href="index.html">Úvod</a><a href="cajovy-listek.html">Čajový lístek</a><a href="dymky-a-jidlo.html">Dýmky a občerstvení</a><a href="o-cajovne.html">O čajovně</a><a href="galerie.html">Galerie</a><a href="kontakt.html" aria-current="page">Kontakt</a></nav>
+  </div>
+</header>
+<section class="pagehead band" style="--img:url(https://images.unsplash.com/photo-1786300412160-518453ca50b5?w=1600&q=70&auto=format&fit=crop)">
+  <div class="wrap">
+    <p class="crumb"><a href="index.html">Úvod</a> / Kontakt</p>
+    <h1>Kontakt</h1>
+    <p class="lead">Najdete nás v centru Rožnova, pár kroků od Masarykova náměstí.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <h2>Adresa</h2>
+      <p class="addr">Nádražní 187<br>756 61 Rožnov pod Radhoštěm</p>
+      <p class="mute">První patro nad obchodem s pánskou módou a galanterií. Z vlakového i autobusového nádraží je to asi pět minut pěšky.</p>
+      <div class="btns">
+        <a class="btn fill" href="https://www.google.com/maps/place/%C4%8Cajovna+U+Slunce/@49.458042,18.1413289,17z" target="_blank" rel="noopener">Mapy Google</a>
+        <a class="btn" href="https://mapy.cz/zakladni?q=%C4%8Cajovna%20U%20Slunce%20Ro%C5%BEnov%20pod%20Radho%C5%A1t%C4%9Bm" target="_blank" rel="noopener">Mapy.cz</a>
+      </div>
+      <h2 style="margin-top:56px">Telefon</h2>
+      <p class="addr"><a href="tel:+420608717488">608 717 488</a></p>
+      <p class="mute">Volejte kvůli rezervaci většího stolu nebo když si nejste jistí otevírací dobou.</p>
+    </div>
+    <div>
+      <h2>Otevírací doba</h2>
+      <p class="status" style="margin-bottom:14px"><i id="dot"></i><span id="nowt">Otevíráme každý den od 14:00</span></p>
+      <table class="hrs"><tbody class="hours-full"></tbody></table>
+      <p class="small mute" style="margin-top:14px">O svátcích může být otevřeno jinak.</p>
+    </div>
+  </div>
+</section>
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px)}
+.addr{font:600 clamp(28px,3vw,36px)/1.2 Lora,serif}
+.addr a{text-decoration:none}
+.two .btn:not(.fill){color:var(--ink)}
+.hrs{width:100%;border-collapse:collapse;font-size:18px}
+.hrs td{padding:14px 2px;border-bottom:1px solid var(--line)}
+.hrs td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band" style="padding-block:56px 28px">
+  <div class="wrap">
+    <div>
+      <h3>Čajovna U Slunce</h3>
+      <p>Nádražní 187, 1. patro<br>756 61 Rožnov pod Radhoštěm</p>
+      <p><a href="tel:+420608717488">608 717 488</a></p>
+    </div>
+    <div>
+      <h3>Otevřeno</h3>
+      <table><tbody class="hours-short"></tbody></table>
+    </div>
+    <div>
+      <h3>Sledujte nás</h3>
+      <p><a href="https://www.facebook.com/p/%C4%8Cajovna-U-Slunce-100067455430623/" target="_blank" rel="noopener">Facebook</a></p>
+      <p><a href="https://www.google.com/maps/place/%C4%8Cajovna+U+Slunce/@49.458042,18.1413289,17z" target="_blank" rel="noopener">Mapy Google</a></p>
+    </div>
+    <div class="end"><span>Čajovna U Slunce · IČ 62314882</span><span>Ilustrační fotografie: Unsplash</span></div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
